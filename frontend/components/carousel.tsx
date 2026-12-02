@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -15,6 +15,7 @@ export default function Carousel({ slides = [] }: CarouselProps) {
   const images = slides;
   const [current, setCurrent] = useState(0);
   const [paused, setPaused] = useState(false);
+  const touchX = useRef<number | null>(null);
 
   useEffect(() => {
     if (!images || images.length < 2 || paused) return;
@@ -28,11 +29,27 @@ export default function Carousel({ slides = [] }: CarouselProps) {
 
   const go = (i: number) => setCurrent((i + images.length) % images.length);
 
+  // geser (swipe) di HP/tablet
+  const onTouchStart = (e: React.TouchEvent) => {
+    touchX.current = e.touches[0].clientX;
+    setPaused(true);
+  };
+  const onTouchEnd = (e: React.TouchEvent) => {
+    const start = touchX.current;
+    touchX.current = null;
+    setPaused(false);
+    if (start == null || images.length < 2) return;
+    const dx = e.changedTouches[0].clientX - start;
+    if (Math.abs(dx) > 40) go(dx < 0 ? current + 1 : current - 1);
+  };
+
   return (
     <section
       className="group relative w-full overflow-hidden bg-cream aspect-video sm:aspect-[3/1]"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
+      onTouchStart={onTouchStart}
+      onTouchEnd={onTouchEnd}
       aria-roledescription="carousel"
     >
       {images.map((slide, index) => {
@@ -74,14 +91,14 @@ export default function Carousel({ slides = [] }: CarouselProps) {
           <button
             onClick={() => go(current - 1)}
             aria-label="Previous slide"
-            className="absolute left-3 top-1/2 hidden h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-white/70 bg-white/20 text-white opacity-0 backdrop-blur-sm transition group-hover:opacity-100 hover:bg-white/40 sm:flex"
+            className="absolute left-2 top-1/2 flex h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full border border-white/70 bg-black/25 text-white backdrop-blur-sm transition hover:bg-white/40 sm:h-10 sm:w-10 [@media(hover:hover)_and_(pointer:fine)]:opacity-0 [@media(hover:hover)_and_(pointer:fine)]:group-hover:opacity-100"
           >
             <Chevron dir="left" />
           </button>
           <button
             onClick={() => go(current + 1)}
             aria-label="Next slide"
-            className="absolute right-3 top-1/2 hidden h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-white/70 bg-white/20 text-white opacity-0 backdrop-blur-sm transition group-hover:opacity-100 hover:bg-white/40 sm:flex"
+            className="absolute right-2 top-1/2 flex h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full border border-white/70 bg-black/25 text-white backdrop-blur-sm transition hover:bg-white/40 sm:h-10 sm:w-10 [@media(hover:hover)_and_(pointer:fine)]:opacity-0 [@media(hover:hover)_and_(pointer:fine)]:group-hover:opacity-100"
           >
             <Chevron dir="right" />
           </button>
