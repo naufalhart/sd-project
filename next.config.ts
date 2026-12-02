@@ -1,7 +1,14 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  experimental: {
+    // upload foto dari panel admin (foto sudah dikecilkan di browser sebelum dikirim)
+    serverActions: { bodySizeLimit: "5mb" },
+  },
+  images: {
+    // foto produk disimpan di Vercel Blob
+    remotePatterns: [{ protocol: "https", hostname: "*.public.blob.vercel-storage.com" }],
+  },
 };
 
 export default nextConfig;

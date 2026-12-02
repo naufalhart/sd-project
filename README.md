@@ -1,5 +1,23 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Struktur folder (MVC)
+
+```
+app/                  Routing Next.js (halaman). Wajib di root; isinya tipis, memanggil backend & frontend.
+middleware.ts         Proteksi /admin (wajib di root).
+backend/
+  db/                 Skema database (schema.ts), migrasi, seed katalog
+  models/             Model: baca/tulis data (produk, banner, foto, admin)
+  controllers/        Controller: server action untuk panel admin & login
+  lib/                Auth, password, upload foto (Vercel Blob), revalidate cache
+  scripts/            Skrip CLI (buat akun admin, upload foto/banner)
+frontend/
+  components/         View: komponen tampilan guest (navbar, carousel, grid, detail, harga)
+  components/admin/   View: komponen panel admin
+  lib/                Helper tampilan (format Rupiah)
+public/               Logo, foto default, size guide
+```
+
 ## Getting Started
 
 First, run the development server:

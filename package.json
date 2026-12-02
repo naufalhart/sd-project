@@ -6,22 +6,36 @@
     "dev": "next dev --turbopack",
     "build": "next build --turbopack",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "db:seed": "tsx backend/db/seed/seed.ts",
+    "db:studio": "drizzle-kit studio",
+    "images:upload": "tsx --conditions=react-server backend/scripts/upload-images.ts",
+    "banners:upload": "tsx --conditions=react-server backend/scripts/upload-banners.ts",
+    "admin:create": "tsx backend/scripts/create-admin.ts"
   },
   "dependencies": {
+    "@vercel/blob": "^2.9.0",
+    "drizzle-orm": "^0.45.4",
+    "next": "15.5.9",
+    "postgres": "^4.2.0",
     "react": "19.1.0",
     "react-dom": "19.1.0",
-    "next": "15.5.9"
+    "server-only": "^0.0.1",
+    "sharp": "^0.34.4"
   },
   "devDependencies": {
-    "typescript": "^5",
+    "@eslint/eslintrc": "^3",
+    "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "@tailwindcss/postcss": "^4",
-    "tailwindcss": "^4",
+    "drizzle-kit": "^0.31.11",
     "eslint": "^9",
     "eslint-config-next": "15.5.5",
-    "@eslint/eslintrc": "^3"
+    "tailwindcss": "^4",
+    "tsx": "^4.23.15",
+    "typescript": "^5"
   }
 }

@@ -1,22 +1,29 @@
 @import "tailwindcss";
 
+/* Palet brand ShintaDewi: putih/krem dengan aksen emas, pink pastel, mocca, maroon. */
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #2b2320;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-jost);
+  --font-serif: var(--font-cormorant);
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+@theme {
+  --color-ivory: #fdfbf7;
+  --color-cream: #f6efe6;
+  --color-sand: #e9ddcc;
+  --color-gold: #b8955a;
+  --color-gold-dark: #8a6a35;
+  --color-blush: #f6e4e2;
+  --color-mocca: #7b5e4c;
+  --color-maroon: #6d1f2b;
+  --color-ink: #2b2320;
 }
 
 html {
@@ -26,7 +33,45 @@ html {
 body {
   background: var(--background);
   color: var(--foreground);
-  scroll-behavior: smooth;
-  font-family: Arial, Helvetica, sans-serif;
-  background-color: white;
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+::selection {
+  background: var(--color-blush);
+  color: var(--color-maroon);
+}
+
+/* Garis ornamen emas kecil di bawah eyebrow judul */
+.ornament {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.ornament::before,
+.ornament::after {
+  content: "";
+  height: 1px;
+  width: 2rem;
+  background: var(--color-gold);
+  opacity: 0.7;
+}
+
+/* Testimoni berjalan otomatis dari kiri ke kanan; berhenti saat disentuh/hover */
+.marquee {
+  mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
+}
+.marquee-track {
+  animation: marquee-right linear infinite;
+}
+.marquee:hover .marquee-track,
+.marquee:focus-within .marquee-track {
+  animation-play-state: paused;
+}
+@keyframes marquee-right {
+  from { transform: translateX(-50%); }
+  to { transform: translateX(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .marquee { overflow-x: auto; }
+  .marquee-track { animation: none; }
 }
