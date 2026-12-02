@@ -1,42 +1,25 @@
 "use client";
 import React, { useState } from "react";
 import Image from "next/image";
-import Navbar from "../../components/navbar/page";
-import products from "../../../public/data/products.json";
-import { notFound } from "next/navigation";
-import ProductComponent from "../page";
-import Footer from "@/app/components/footer/page";
 import Link from "next/link";
+import type { ProductDetail as ProductDetailData } from "@/lib/products";
+import { formatPriceRange } from "@/lib/format";
 
-// Tambahkan interface untuk tipe params
-interface ProductPageProps {
-  params: Promise<{ id: string }>;
-}
-
-export default function ProductDetail({ params }: ProductPageProps) {
-  // Gunakan React.use() untuk unwrap promise params (Next.js 15+)
-  const { id } = React.use(params) as { id: string };
-
+export default function ProductDetail({ product }: { product: ProductDetailData }) {
   const [currentIndex, setCurrentIndex] = useState(0);
-  const product = products.find((p) => p.id.toString() === id);
-  if (!product) notFound();
 
   const nextSlide = () =>
-    setCurrentIndex((prev) => (prev + 1) % product.image.length);
+    setCurrentIndex((prev) => (prev + 1) % product.images.length);
 
   const prevSlide = () =>
     setCurrentIndex(
-      (prev) => (prev - 1 + product.image.length) % product.image.length
+      (prev) => (prev - 1 + product.images.length) % product.images.length
     );
 
   const [showGuide, setShowGuide] = useState(false);
 
   return (
     <>
-      <Navbar />
-      <div className="bg-white font-serif">
-        <div className="pt-6">
-          
           {/* breadcrumb tetap */}
           <nav aria-label="Breadcrumb">
             <ol
@@ -83,11 +66,11 @@ export default function ProductDetail({ params }: ProductPageProps) {
                 className="flex transition-transform duration-700 ease-in-out h-full"
                 style={{ transform: `translateX(-${currentIndex * 100}%)` }}
               >
-                {product.image && product.image.length > 0 ? (
-                  product.image.map((img, index) => (
+                {product.images.length > 0 ? (
+                  product.images.map((img, index) => (
                     <div key={index} className="relative w-full aspect-square flex-shrink-0">
                       <Image
-                        src={`/image/${img}`}
+                        src={img}
                         alt={`${product.name} ${index + 1}`}
                         fill
                         className="object-cover"
@@ -116,9 +99,9 @@ export default function ProductDetail({ params }: ProductPageProps) {
               </button>
 
               {/* indikator */}
-              {product.image && product.image.length > 0 && (
+              {product.images.length > 0 && (
                 <div className="absolute bottom-3 left-1/2 -translate-x-1/2 flex space-x-2">
-                  {product.image.map((_, index) => (
+                  {product.images.map((_, index) => (
                     <button
                       key={index}
                       onClick={() => setCurrentIndex(index)}
@@ -140,7 +123,7 @@ export default function ProductDetail({ params }: ProductPageProps) {
                 {product.name}
               </h1>
               <p className="mt-4 text-2xl font-semibold text-gray-800 font-sans">
-                {product.price}
+                {formatPriceRange(product.minPriceIdr, product.maxPriceIdr)}
               </p>
 
 
@@ -149,8 +132,8 @@ export default function ProductDetail({ params }: ProductPageProps) {
                   <h3 className="text-sm font-semibold text-black mt-6">Color</h3>
                   <fieldset aria-label="Choose a color" className="mt-4">
                     <div className="grid grid-cols-4 gap-3">
-                      {product.color && product.color.length > 0 ? (
-                        product.color.map((size: string, index: number) => (
+                      {product.colors.length > 0 ? (
+                        product.colors.map((size: string, index: number) => (
                           <label
                             key={index}
                             aria-label={size}
@@ -224,8 +207,8 @@ export default function ProductDetail({ params }: ProductPageProps) {
 
                   <fieldset aria-label="Choose a size" className="mt-4">
                     <div className="grid grid-cols-4 gap-3">
-                      {product.size && product.size.length > 0 ? (
-                        product.size.map((size: string, index: number) => (
+                      {product.sizes.length > 0 ? (
+                        product.sizes.map((size: string, index: number) => (
                           <label
                             key={index}
                             aria-label={size}
@@ -269,9 +252,9 @@ export default function ProductDetail({ params }: ProductPageProps) {
               <h3 className="text-sm font-medium text-gray-900">Highlights</h3>
 
               <div className="mt-4">
-                {product.highlight && product.highlight.length > 0 ? (
+                {product.highlights.length > 0 ? (
                   <ul role="list" className="list-disc space-y-2 pl-4 text-sm">
-                    {product.highlight.map((item: string, index: number) => (
+                    {product.highlights.map((item: string, index: number) => (
                       <li key={index} className="text-gray-400">
                         <span className="text-gray-600">{item}</span>
                       </li>
@@ -303,12 +286,6 @@ export default function ProductDetail({ params }: ProductPageProps) {
               </div>
             </div>
           </div>
-          <h2 className="text-2xl font-bold tracking-tight text-gray-900 font-serif
-                     mx-auto max-w-2xl px-4 mt-12 sm:px-6 lg:max-w-7xl lg:px-8">Explore more</h2>
-          <ProductComponent />
-          <Footer />
-        </div>
-      </div>
     </>
   );
 }
