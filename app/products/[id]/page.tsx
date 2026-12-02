@@ -8,13 +8,13 @@ import ProductComponent from "../page";
 import Footer from "@/app/components/footer/page";
 import Link from "next/link";
 
-// ✅ Tambahkan interface untuk tipe params
+// Tambahkan interface untuk tipe params
 interface ProductPageProps {
   params: Promise<{ id: string }>;
 }
 
 export default function ProductDetail({ params }: ProductPageProps) {
-  // ✅ Gunakan React.use() untuk unwrap promise params (Next.js 15+)
+  // Gunakan React.use() untuk unwrap promise params (Next.js 15+)
   const { id } = React.use(params) as { id: string };
 
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -36,6 +36,7 @@ export default function ProductDetail({ params }: ProductPageProps) {
       <Navbar />
       <div className="bg-white font-serif">
         <div className="pt-6">
+          
           {/* breadcrumb tetap */}
           <nav aria-label="Breadcrumb">
             <ol
@@ -240,7 +241,7 @@ export default function ProductDetail({ params }: ProductPageProps) {
                               readOnly
                               className="absolute inset-0 appearance-none focus:outline-none"
                             />
-                            <span className="text-sm font-medium uppercase">{size}</span>
+                            <span className="text-sm font-medium">{size}</span>
                           </label>
                         ))
                       ) : (

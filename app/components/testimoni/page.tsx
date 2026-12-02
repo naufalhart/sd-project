@@ -10,7 +10,7 @@ export default function Testimoni() {
           <h2 className="mb-4 text-4xl tracking-tight font-extrabold text-gray-900">
             Testimonials
           </h2>
-          <p className="mb-8 font-light text-gray-500 lg:mb-16 sm:text-xl">
+          <p className="mb-8 font-light text-gray-900 lg:mb-16 sm:text-xl">
             Explore the whole collection of open-source web components and elements built with the utility classes from Tailwind
           </p>
         </div>

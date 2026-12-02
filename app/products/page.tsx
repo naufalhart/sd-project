@@ -11,7 +11,7 @@ function Products() {
                         {products.map((p) => (
                         <div key={p.id} className="group relative">
                             
-                            <img src={`/image/${p.image[0]}`} alt="/image/logo.jpg" className="aspect-square w-full rounded-md bg-gray-200 object-cover group-hover:opacity-75 lg:aspect-auto lg:h-80" />
+                            <img src={p.image[0] ? (`/image/${p.image[0]}`) : (`/image/logo.jpg`)} alt="Product Image" className="aspect-square w-full rounded-md bg-gray-200 object-cover group-hover:opacity-75 lg:aspect-auto lg:h-80" />
                             <div className="mt-4 flex justify-between">
                                 <div>
                                     <h3 className="text-sm text-gray-700">
