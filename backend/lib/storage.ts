@@ -3,7 +3,6 @@
 // Setiap foto dikompres dulu ke WebP (maks. 2000 px) supaya website tetap cepat,
 // jadi foto langsung dari kamera/HP yang besar pun tetap bisa diupload.
 import { del, put } from "@vercel/blob";
-import sharp from "sharp";
 
 const ALLOWED_TYPES = ["image/jpeg", "image/png", "image/webp", "image/avif", "image/heic", "image/heif"];
 export const MAX_IMAGE_BYTES = 25 * 1024 * 1024; // batas file asli: 25 MB
@@ -23,6 +22,8 @@ async function uploadImage(pathPrefix: string, data: Blob | Buffer, contentType:
   if (size > MAX_IMAGE_BYTES) throw new Error("Ukuran foto maksimal 25 MB");
 
   const input = data instanceof Blob ? Buffer.from(await data.arrayBuffer()) : data;
+  // sharp dimuat hanya saat upload, supaya halaman admin lain tetap jalan walau modul native bermasalah
+  const { default: sharp } = await import("sharp");
   const optimized = await sharp(input)
     .rotate() // ikuti orientasi EXIF dari kamera
     .resize({ width: MAX_DIMENSION, height: MAX_DIMENSION, fit: "inside", withoutEnlargement: true })
