@@ -1,0 +1,639 @@
+{
+  "products": [
+    {
+      "slug": "amira-set",
+      "name": "Amira Set",
+      "category": "Set",
+      "description": null,
+      "details": null,
+      "highlights": [],
+      "status": "active",
+      "images": [],
+      "variants": [
+        {
+          "sku": "OT1-01",
+          "color": "Mocca",
+          "size": "All Size",
+          "priceIdr": 1966800,
+          "stock": 2
+        },
+        {
+          "sku": "OT1-03",
+          "color": "Pink",
+          "size": "All Size",
+          "priceIdr": 1966800,
+          "stock": 1
+        },
+        {
+          "sku": "OT1-05",
+          "color": "Champagne",
+          "size": "All Size",
+          "priceIdr": 1966800,
+          "stock": 1
+        }
+      ]
+    },
+    {
+      "slug": "ameena-tunic",
+      "name": "Ameena Tunic",
+      "category": "Tunic",
+      "description": null,
+      "details": null,
+      "highlights": [],
+      "status": "active",
+      "images": [],
+      "variants": [
+        {
+          "sku": "O1-02",
+          "color": "Champagne - BW",
+          "size": "All Size",
+          "priceIdr": 1966800,
+          "stock": 2
+        },
+        {
+          "sku": "O1-04",
+          "color": "Black - BW",
+          "size": "All Size",
+          "priceIdr": 1966800,
+          "stock": 0
+        },
+        {
+          "sku": "O1-07",
+          "color": "Rose Gold",
+          "size": "All Size",
+          "priceIdr": 1966800,
+          "stock": 2
+        },
+        {
+          "sku": "O1-07-XXL",
+          "color": "Rose Gold",
+          "size": "XXL",
+          "priceIdr": 1966800,
+          "stock": 1
+        },
+        {
+          "sku": "T1-05",
+          "color": "Sage",
+          "size": "All Size",
+          "priceIdr": 1966800,
+          "stock": 2
+        },
+        {
+          "sku": "T1-06",
+          "color": "Lilac",
+          "size": "All Size",
+          "priceIdr": 1966800,
+          "stock": 0
+        }
+      ]
+    },
+    {
+      "slug": "anna-tunic",
+      "name": "Anna Tunic",
+      "category": "Tunic",
+      "description": null,
+      "details": null,
+      "highlights": [],
+      "status": "active",
+      "images": [],
+      "variants": [
+        {
+          "sku": "T5-05",
+          "color": "Black",
+          "size": "All Size",
+          "priceIdr": 1897500,
+          "stock": 2
+        },
+        {
+          "sku": "T5-05-XXL",
+          "color": "Black",
+          "size": "XXL",
+          "priceIdr": 1897500,
+          "stock": 1
+        },
+        {
+          "sku": "T5-08",
+          "color": "Sage",
+          "size": "All Size",
+          "priceIdr": 1897500,
+          "stock": 2
+        },
+        {
+          "sku": "T5-04",
+          "color": "Pink",
+          "size": "All Size",
+          "priceIdr": 1897500,
+          "stock": 2
+        }
+      ]
+    },
+    {
+      "slug": "daisy-tunic",
+      "name": "Daisy Tunic",
+      "category": "Tunic",
+      "description": null,
+      "details": null,
+      "highlights": [],
+      "status": "active",
+      "images": [],
+      "variants": [
+        {
+          "sku": "DTC-01",
+          "color": "White Cotton",
+          "size": "All Size",
+          "priceIdr": 1237500,
+          "stock": 7
+        }
+      ]
+    },
+    {
+      "slug": "irish-set",
+      "name": "Irish Set",
+      "category": "Set",
+      "description": null,
+      "details": null,
+      "highlights": [],
+      "status": "active",
+      "images": [],
+      "variants": [
+        {
+          "sku": "T15-02",
+          "color": "Champagne",
+          "size": "All Size",
+          "priceIdr": 1237500,
+          "stock": 2
+        },
+        {
+          "sku": "T15-03",
+          "color": "Black",
+          "size": "All Size",
+          "priceIdr": 1237500,
+          "stock": 1
+        },
+        {
+          "sku": "T15-04",
+          "color": "Pink",
+          "size": "All Size",
+          "priceIdr": 1237500,
+          "stock": 2
+        },
+        {
+          "sku": "T15-05",
+          "color": "Mauve",
+          "size": "All Size",
+          "priceIdr": 1237500,
+          "stock": 1
+        }
+      ]
+    },
+    {
+      "slug": "jasmine-dress",
+      "name": "Jasmine Dress",
+      "category": "Dress",
+      "description": null,
+      "details": null,
+      "highlights": [],
+      "status": "active",
+      "images": [],
+      "variants": [
+        {
+          "sku": "O3-01",
+          "color": "Black",
+          "size": "All Size",
+          "priceIdr": 2062500,
+          "stock": 4
+        },
+        {
+          "sku": "O3-02",
+          "color": "Champagne",
+          "size": "All Size",
+          "priceIdr": 2062500,
+          "stock": 3
+        },
+        {
+          "sku": "O3-02-XXL",
+          "color": "Champagne",
+          "size": "XXL",
+          "priceIdr": 2062500,
+          "stock": 1
+        },
+        {
+          "sku": "O3-09T",
+          "color": "Emerald",
+          "size": "All Size",
+          "priceIdr": 2062500,
+          "stock": 1
+        }
+      ]
+    },
+    {
+      "slug": "kirana-set",
+      "name": "Kirana Set",
+      "category": "Set",
+      "description": null,
+      "details": null,
+      "highlights": [],
+      "status": "active",
+      "images": [],
+      "variants": [
+        {
+          "sku": "O2-01",
+          "color": "Baby Blue",
+          "size": "All Size",
+          "priceIdr": 1626900,
+          "stock": 2
+        },
+        {
+          "sku": "O2-03",
+          "color": "Baby Pink",
+          "size": "All Size",
+          "priceIdr": 1626900,
+          "stock": 0
+        },
+        {
+          "sku": "T2-02",
+          "color": "Blue",
+          "size": "All Size",
+          "priceIdr": 1303500,
+          "stock": 8
+        },
+        {
+          "sku": "T2-04",
+          "color": "Mauve",
+          "size": "All Size",
+          "priceIdr": 1303500,
+          "stock": 5
+        },
+        {
+          "sku": "T2-05",
+          "color": "Sage",
+          "size": "All Size",
+          "priceIdr": 1303500,
+          "stock": 6
+        },
+        {
+          "sku": "T2-07",
+          "color": "Black",
+          "size": "All Size",
+          "priceIdr": 1303500,
+          "stock": 4
+        }
+      ]
+    },
+    {
+      "slug": "kiarra-set",
+      "name": "Kiarra Set",
+      "category": "Set",
+      "description": null,
+      "details": null,
+      "highlights": [],
+      "status": "active",
+      "images": [],
+      "variants": [
+        {
+          "sku": "T3-01",
+          "color": "Mauve",
+          "size": "All Size",
+          "priceIdr": 1633500,
+          "stock": 0
+        },
+        {
+          "sku": "T3-02",
+          "color": "White Gold",
+          "size": "All Size",
+          "priceIdr": 1633500,
+          "stock": 0
+        },
+        {
+          "sku": "T3-04T",
+          "color": "Champagne",
+          "size": "All Size",
+          "priceIdr": 1633500,
+          "stock": 3
+        },
+        {
+          "sku": "T3-07T",
+          "color": "White",
+          "size": "All Size",
+          "priceIdr": 1633500,
+          "stock": 2
+        },
+        {
+          "sku": "T3-09T",
+          "color": "Blue",
+          "size": "All Size",
+          "priceIdr": 1633500,
+          "stock": 0
+        },
+        {
+          "sku": "T3-09T-XXL",
+          "color": "Blue",
+          "size": "XXL",
+          "priceIdr": 1633500,
+          "stock": 1
+        }
+      ]
+    },
+    {
+      "slug": "namira-set",
+      "name": "Namira Set",
+      "category": "Set",
+      "description": null,
+      "details": null,
+      "highlights": [],
+      "status": "active",
+      "images": [],
+      "variants": [
+        {
+          "sku": "SNT-02",
+          "color": "White",
+          "size": "All Size",
+          "priceIdr": 1303500,
+          "stock": 3
+        },
+        {
+          "sku": "SNT-03",
+          "color": "Blue",
+          "size": "All Size",
+          "priceIdr": 1303500,
+          "stock": 6
+        },
+        {
+          "sku": "SNT-04",
+          "color": "Sage",
+          "size": "All Size",
+          "priceIdr": 1303500,
+          "stock": 6
+        }
+      ]
+    },
+    {
+      "slug": "rania-set",
+      "name": "Rania Set",
+      "category": "Set",
+      "description": null,
+      "details": null,
+      "highlights": [],
+      "status": "active",
+      "images": [],
+      "variants": [
+        {
+          "sku": "T8-01T",
+          "color": "Maroon",
+          "size": "All Size",
+          "priceIdr": 1966800,
+          "stock": 1
+        },
+        {
+          "sku": "T8-01T-XXL",
+          "color": "Maroon",
+          "size": "XXL",
+          "priceIdr": 1966800,
+          "stock": 1
+        },
+        {
+          "sku": "T8-07T",
+          "color": "Champagne 02",
+          "size": "All Size",
+          "priceIdr": 1966800,
+          "stock": 2
+        },
+        {
+          "sku": "T8-09T",
+          "color": "Sage",
+          "size": "All Size",
+          "priceIdr": 1966800,
+          "stock": 5
+        },
+        {
+          "sku": "T8-13T",
+          "color": "Pink",
+          "size": "All Size",
+          "priceIdr": 1966800,
+          "stock": 2
+        },
+        {
+          "sku": "T8-13T-XXL",
+          "color": "Pink",
+          "size": "XXL",
+          "priceIdr": 1966800,
+          "stock": 1
+        },
+        {
+          "sku": "T8-15T",
+          "color": "Peach",
+          "size": "All Size",
+          "priceIdr": 1966800,
+          "stock": 1
+        },
+        {
+          "sku": "T8-15T-XXL",
+          "color": "Peach",
+          "size": "XXL",
+          "priceIdr": 1966800,
+          "stock": 1
+        },
+        {
+          "sku": "T8-16T",
+          "color": "Champagne 01",
+          "size": "All Size",
+          "priceIdr": 1966800,
+          "stock": 1
+        },
+        {
+          "sku": "T8-17T",
+          "color": "Mauve",
+          "size": "All Size",
+          "priceIdr": 1966800,
+          "stock": 0
+        },
+        {
+          "sku": "T8-18T",
+          "color": "Red",
+          "size": "All Size",
+          "priceIdr": 1966800,
+          "stock": 3
+        },
+        {
+          "sku": "T8-19T",
+          "color": "Yellow",
+          "size": "All Size",
+          "priceIdr": 1966800,
+          "stock": 2
+        },
+        {
+          "sku": "T8-20",
+          "color": "Sage",
+          "size": "All Size",
+          "priceIdr": 1966800,
+          "stock": 2
+        },
+        {
+          "sku": "T8-21",
+          "color": "Silver",
+          "size": "All Size",
+          "priceIdr": 1966800,
+          "stock": 3
+        },
+        {
+          "sku": "T8-22",
+          "color": "Mauve",
+          "size": "All Size",
+          "priceIdr": 1966800,
+          "stock": 1
+        },
+        {
+          "sku": "T8-14T",
+          "color": "Silver",
+          "size": "All Size",
+          "priceIdr": 1966800,
+          "stock": 1
+        }
+      ]
+    },
+    {
+      "slug": "premium-batik-shirt",
+      "name": "Premium Batik Shirt",
+      "category": "Kemeja",
+      "description": null,
+      "details": null,
+      "highlights": [],
+      "status": "active",
+      "images": [],
+      "variants": [
+        {
+          "sku": "RB-01",
+          "color": null,
+          "size": "S",
+          "priceIdr": 1089000,
+          "stock": 10
+        },
+        {
+          "sku": "RB-02",
+          "color": null,
+          "size": "M",
+          "priceIdr": 1089000,
+          "stock": 14
+        },
+        {
+          "sku": "RB-03",
+          "color": null,
+          "size": "L",
+          "priceIdr": 1155000,
+          "stock": 1
+        },
+        {
+          "sku": "RB-04",
+          "color": null,
+          "size": "XL",
+          "priceIdr": 1155000,
+          "stock": 8
+        },
+        {
+          "sku": "RB-05",
+          "color": null,
+          "size": "XXL",
+          "priceIdr": 1155000,
+          "stock": 7
+        }
+      ]
+    },
+    {
+      "slug": "batik-shirt",
+      "name": "Batik Shirt",
+      "category": "Kemeja",
+      "description": null,
+      "details": null,
+      "highlights": [],
+      "status": "active",
+      "images": [],
+      "variants": [
+        {
+          "sku": "MS-1M",
+          "color": "Type 1",
+          "size": "M",
+          "priceIdr": 412500,
+          "stock": 3
+        },
+        {
+          "sku": "MS-2M",
+          "color": "Type 2",
+          "size": "M",
+          "priceIdr": 363000,
+          "stock": 2
+        },
+        {
+          "sku": "MS-2L",
+          "color": "Type 2",
+          "size": "L",
+          "priceIdr": 363000,
+          "stock": 3
+        }
+      ]
+    },
+    {
+      "slug": "bomber-jacket",
+      "name": "Bomber Jacket",
+      "category": "Jaket",
+      "description": null,
+      "details": null,
+      "highlights": [],
+      "status": "active",
+      "images": [],
+      "variants": [
+        {
+          "sku": "JAC-SP-J-M",
+          "color": null,
+          "size": "M",
+          "priceIdr": 1864500,
+          "stock": 2
+        },
+        {
+          "sku": "JAC-SP-J-XXL",
+          "color": null,
+          "size": "XXL",
+          "priceIdr": 1864500,
+          "stock": 3
+        }
+      ]
+    },
+    {
+      "slug": "batik-set-myra",
+      "name": "Batik Set - Myra",
+      "category": "Set",
+      "description": null,
+      "details": null,
+      "highlights": [],
+      "status": "active",
+      "images": [],
+      "variants": [
+        {
+          "sku": null,
+          "color": "Pink",
+          "size": "All Size",
+          "priceIdr": 521400,
+          "stock": 1
+        }
+      ]
+    },
+    {
+      "slug": "batik-set-daisy",
+      "name": "Batik Set - Daisy",
+      "category": "Set",
+      "description": null,
+      "details": null,
+      "highlights": [],
+      "status": "active",
+      "images": [],
+      "variants": [
+        {
+          "sku": null,
+          "color": null,
+          "size": "All Size",
+          "priceIdr": 521400,
+          "stock": 4
+        }
+      ]
+    }
+  ]
+}
